@@ -6,17 +6,17 @@ I study **Global Business and Financial Services** at Rathinam Global Deemed to 
 
 ## Selected work
 
-### [SlotIQ](https://github.com/mithunaradya-ai/teammitras-solo) · Warehouse operations
-
-Where should each product go? SlotIQ compares placement strategies using demand, travel distance and physical constraints. In a [synthetic benchmark](https://github.com/mithunaradya-ai/teammitras-solo/blob/main/REPORT.md) with 300 products and 5,000 order lines, two strategies came within 22 metres of each other over a modelled week. That small gap makes the cost of moving stock worth a closer look.
-
-### [MITRAS](https://github.com/mithunaradya-ai/NIZAMS/tree/main/kiosk_app) · Public services
-
-What if someone can describe what they need but doesn't know the name of a government scheme? This kiosk prototype takes voice or typed questions, searches scheme records and can read the result aloud. [Kiosk interface](https://github.com/mithunaradya-ai/NIZAMS/tree/main/kiosk_web) · [Tests](https://github.com/mithunaradya-ai/NIZAMS/tree/main/kiosk_tests)
-
 ### [Second Life Ledger](https://github.com/mithunaradya-ai/Second-Life-Ledger-powered-by-mitras) · Circular economy
 
-Which local buyer could help a hostel kitchen put waste to better use? The prototype ranks available uses and estimates the value of adding a missing buyer. Its prices and buyers are illustrative. [Read the business case](https://github.com/mithunaradya-ai/Second-Life-Ledger-powered-by-mitras/blob/main/REPORT.md)
+Which kitchen should a waste prevention team visit first? In a [30-day campus audit](https://webfiles.amrita.edu/2025/10/campus-food-waste-tracking-at-amrita-vishwa-vidyapeetham.pdf#page=3), one mess served 200 fewer meals a day yet generated 15 kg more waste. That works out to **48.2 versus 40.0 grams per meal**. [See the calculations and data](https://github.com/mithunaradya-ai/Second-Life-Ledger-powered-by-mitras#campus-dining-audit).
+
+### [SlotIQ](https://github.com/mithunaradya-ai/slotiq-warehouse-slotting) · Warehouse operations
+
+SlotIQ compares warehouse layouts by walking distance, product fit and the number of stock moves. The [benchmark report](https://github.com/mithunaradya-ai/slotiq-warehouse-slotting/blob/main/REPORT.md) explains the simulation and its limits.
+
+### [MITRAS](https://github.com/mithunaradya-ai/mitras-scheme-kiosk/tree/main/kiosk_app) · Public services
+
+What if someone can describe what they need but doesn't know the name of a government scheme? This kiosk prototype takes voice or typed questions, searches scheme records and can read the result aloud. [Kiosk interface](https://github.com/mithunaradya-ai/mitras-scheme-kiosk/tree/main/kiosk_web) · [Tests](https://github.com/mithunaradya-ai/mitras-scheme-kiosk/tree/main/kiosk_tests)
 
 ### [30 Day Focus](https://github.com/mithunaradya-ai/30-day-focus/tree/main/src) · Student productivity
 
